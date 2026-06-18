@@ -84,7 +84,7 @@ The Arduino processes this input to determine the fire's direction, controls the
 
 ## Demo Video
 
-https://github.com/user-attachments/assets/0d6f8e3f-a0ad-4d8a-abdd-cfc5ffbcb5ff
+https://github.com/user-attachments/assets/8c2ce47d-5839-4839-8846-e480bedefb76
 
 ---
 ## Author
